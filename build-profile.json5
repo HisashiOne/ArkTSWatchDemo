@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "storeFile": "D:/Documents/SmartCultivoCertificates/smartp12.p12",
+          "storePassword": "00000019907030DF7A105F7F12826C48D9384EEB7350C5412167FACCF9220DED19187F456A46351854",
+          "keyAlias": "key0",
+          "keyPassword": "000000199380CF35374648568E35ED816D155F0035C6A905310FDD5357C71BDC16898FA33837396D31",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/Documents/SmartCultivoCertificates/smartcultivoprofiledebugDebug.p7b",
+          "certpath": "D:/Documents/SmartCultivoCertificates/smartcultivocert.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.0(18)",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
